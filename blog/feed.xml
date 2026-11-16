@@ -5,27 +5,35 @@
   <link>https://na-tap.github.io</link>
   <description>My blog</description>
   <item>
+    <title>Shifting log</title>
+    <link
+            >https://na-tap.github.io/blog/year2026/nov/day16/shifting_log.html</link>
+    <description />
+    <pubDate>16 Nov 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
     <title>The cool stuff I am making!!!</title>
     <link>https://na-tap.github.io/blog/year2026/oct/day20/an_update.html</link>
-    <description></description>
+    <description />
     <pubDate>20 Oct 2026 00:00:00 GMT</pubDate>
   </item>
   <item>
     <title>Indian independence day</title>
-    <link>https://na-tap.github.io/blog/year2026/aug/day15/happy_independence_ind.html</link>
-    <description></description>
+    <link
+            >https://na-tap.github.io/blog/year2026/aug/day15/happy_independence_ind.html</link>
+    <description />
     <pubDate>15 Aug 2026 00:00:00 GMT</pubDate>
   </item>
   <item>
     <title>Ataxx rules</title>
     <link>https://na-tap.github.io/blog/undated/ataxx.html</link>
-    <description></description>
+    <description />
     <pubDate>01 Jan 1970 00:00:00 GMT</pubDate>
   </item>
   <item>
     <title>Chess game</title>
     <link>https://na-tap.github.io/blog/undated/chessgame.html</link>
-    <description></description>
+    <description />
     <pubDate>01 Jan 1970 00:00:00 GMT</pubDate>
   </item>
 </channel>
