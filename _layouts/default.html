@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{ page.title }} | {{ site.title }}</title>
+        <link rel="stylesheet" href="{{ '/assets/css/style.css'|relative_url }}">
+  {% feed_meta %}
+  {% seo %}
+    </head>
+    <body>
+        <head><h1>Anay's NEW site!</h1>
+            <a href="{{ '/feed.xml'|relative_url }}">RSS Feed</a>
+            <a href="/blog/index.html"></a>
+        </head>
+        {{ content }}
+    </body>
+</html>

@@ -1,0 +1,18 @@
+title: Anay's Site
+description: A site
+author: Anay Aashutosh Taparia
+
+url: "https://na-tap.github.io"
+baseurl: ""
+
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - LICENSE
+  - justicase/

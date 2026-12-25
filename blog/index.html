@@ -1,0 +1,17 @@
+---
+layout: default
+title: Home
+---
+
+<section class="intro">
+    <h1>Welcome to My Site</h1>
+    <p>This is anay's blog. </p>
+</section>
+<ul>
+    {% for post in site.posts %}
+        <li>
+            <a href="{{ post.url|relative_url }}">{{ post.title }}</a>
+            <span>— {{ post.date|date: "%B %d, %Y" }}</span>
+        </li>
+    {% endfor %}
+</ul>
