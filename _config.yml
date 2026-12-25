@@ -5,6 +5,8 @@ author: Anay Aashutosh Taparia
 url: "https://na-tap.github.io"
 baseurl: ""
 
+theme: null
+
 permalink: /blog/:title/
 
 plugins:
